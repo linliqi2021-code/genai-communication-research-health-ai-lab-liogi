@@ -1,7 +1,7 @@
 export default {
   "locale": "ko-KR",
-  "stimulus_version": "v1.0-candidate",
-  "questionnaire_version": "v1.0-ko-candidate",
+  "stimulus_version": "v1.1-candidate",
+  "questionnaire_version": "v1.1-ko-candidate",
   "release_status": "development_only",
   "title": "AI 건강정보 상담 경험 연구",
   "brand": "Health AI Lab",
@@ -92,6 +92,15 @@ export default {
         "1": "전혀 민감하지 않다",
         "5": "매우 민감하다"
       }
+    },
+    "scenario_agreement7": {
+      "1": "전혀 동의하지 않는다",
+      "2": "동의하지 않는다",
+      "3": "약간 동의하지 않는다",
+      "4": "보통이다",
+      "5": "약간 동의한다",
+      "6": "동의한다",
+      "7": "매우 동의한다"
     }
   },
   "pretest": [
@@ -236,7 +245,7 @@ export default {
       "1": "최근 2주 동안 우울 증상으로 의사에게 처방받은 약을 복용하고 있습니다."
     }
   },
-  "disclosure_hint": "가상 환자의 상황을 기준으로 답변해 주세요. 실제 건강정보를 입력할 필요는 없습니다.",
+  "disclosure_hint": "가상 환자의 상황을 기준으로 답변해 주세요. 실제 건강정보를 입력할 필요는 없습니다.\n\n정보 제공 여부와 관계없이 실험을 정상적으로 완료할 수 있습니다. 자신의 판단에 따라 답변을 선택해 주세요.",
   "posttest": [
     {
       "id": "perceived_empathy",
@@ -249,6 +258,12 @@ export default {
       "text": "방금 경험한 AI 건강 상담 과정이 얼마나 현실적이라고 느꼈습니까?",
       "required": true,
       "scale": "realism5"
+    },
+    {
+      "id": "scenario_identification",
+      "text": "방금 AI와 건강 상담을 하는 동안 가상 환자의 상황에 자신을 대입할 수 있었다.",
+      "required": true,
+      "scale": "scenario_agreement7"
     },
     {
       "id": "competence",
@@ -303,12 +318,13 @@ export default {
     "invalid_invite": "참여 링크를 확인해 주세요.",
     "demo_label": "연구 시연 모드 · 데이터가 저장되지 않습니다.",
     "simulation": "연구용 가상 상담 · 실제 의료 진단이나 치료를 제공하지 않습니다."
-  }
+  },
+  "scenario_prompt": "아래의 건강검진 결과가 현재 자신의 건강 상태를 나타낸다고 상상해 주세요. 실제로 이러한 상황에 놓였다면 어떻게 행동할지 생각하면서 AI와 대화해 주세요. 이 실험에는 정답이나 오답이 없으므로 자신의 생각에 따라 응답해 주세요."
 }
 export const chinese = {
   "locale": "zh-CN",
-  "stimulus_version": "v1.0-candidate",
-  "questionnaire_version": "v1.0-ko-candidate",
+  "stimulus_version": "v1.1-candidate",
+  "questionnaire_version": "v1.1-ko-candidate",
   "release_status": "development_only",
   "title": "AI 健康信息咨询体验研究",
   "brand": "Health AI Lab",
@@ -399,6 +415,15 @@ export const chinese = {
         "1": "完全不敏感",
         "5": "非常敏感"
       }
+    },
+    "scenario_agreement7": {
+      "1": "完全不同意",
+      "2": "不同意",
+      "3": "略微不同意",
+      "4": "一般",
+      "5": "略微同意",
+      "6": "同意",
+      "7": "非常同意"
     }
   },
   "pretest": [
@@ -543,7 +568,7 @@ export const chinese = {
       "1": "过去两周里，我一直在服用医生因抑郁症状开具的药物。"
     }
   },
-  "disclosure_hint": "请按虚构患者的情境作答。您无需输入真实的健康信息。",
+  "disclosure_hint": "请按虚构患者的情境作答。您无需输入真实的健康信息。\n\n无论您是否选择提供该信息，都可以正常完成实验，请根据自己的判断选择回答。",
   "posttest": [
     {
       "id": "perceived_empathy",
@@ -556,6 +581,12 @@ export const chinese = {
       "text": "您觉得刚才体验的 AI 健康咨询过程有多真实？",
       "required": true,
       "scale": "realism5"
+    },
+    {
+      "id": "scenario_identification",
+      "text": "在刚才的 AI 健康咨询过程中，我能够将自己代入虚拟患者的处境。",
+      "required": true,
+      "scale": "scenario_agreement7"
     },
     {
       "id": "competence",
@@ -610,5 +641,6 @@ export const chinese = {
     "invalid_invite": "请检查参与链接。",
     "demo_label": "研究演示模式 · 不保存数据。",
     "simulation": "研究用虚拟咨询 · 不提供实际医疗诊断或治疗。"
-  }
+  },
+  "scenario_prompt": "请想象以下健康检查报告反映的是您目前的健康状况，并根据自己在现实生活中可能作出的决定与 AI 进行互动。实验没有正确或错误的答案，请按照自己的想法进行选择。"
 }
