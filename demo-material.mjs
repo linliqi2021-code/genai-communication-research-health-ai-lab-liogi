@@ -1,7 +1,7 @@
 export default {
   "locale": "ko-KR",
-  "stimulus_version": "v1.1-candidate",
-  "questionnaire_version": "v1.1-ko-candidate",
+  "stimulus_version": "v1.2-candidate",
+  "questionnaire_version": "v1.2-ko-candidate",
   "release_status": "development_only",
   "title": "AI 건강정보 상담 경험 연구",
   "brand": "Health AI Lab",
@@ -323,8 +323,8 @@ export default {
 }
 export const chinese = {
   "locale": "zh-CN",
-  "stimulus_version": "v1.1-candidate",
-  "questionnaire_version": "v1.1-ko-candidate",
+  "stimulus_version": "v1.2-candidate",
+  "questionnaire_version": "v1.2-ko-candidate",
   "release_status": "development_only",
   "title": "AI 健康信息咨询体验研究",
   "brand": "Health AI Lab",
